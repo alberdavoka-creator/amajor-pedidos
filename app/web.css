@@ -1,0 +1,23 @@
+/* Versão web: ecrãs largos e janela de leitura. Só afecta o ecrã, não a impressão. */
+.wleitor{position:fixed;inset:0;z-index:1100;background:#000b;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.wleitor .cx{background:var(--card);color:var(--tx);border-radius:16px;padding:16px;width:100%;max-width:440px;display:flex;flex-direction:column;gap:10px}
+.wleitor .btn{margin:0;text-align:center;cursor:pointer}
+.wleitor label.btn{color:var(--c);font-size:14px}
+.wleitor video{width:100%;max-height:50vh;background:#000;border-radius:10px;object-fit:cover}
+.wleitor video[hidden]{display:none}
+@media screen and (min-width:900px){
+  body:has(nav a){padding:0 0 24px 210px}
+  nav{top:0;right:auto;width:210px;flex-direction:column;border-top:0;border-right:1px solid var(--ln);padding:12px 8px;gap:4px}
+  nav:empty{display:none}
+  nav a{flex:none;display:flex;align-items:center;gap:12px;text-align:left;font-size:15px;padding:11px 12px;border-radius:10px}
+  nav a b{font-size:20px}
+  nav a.on{background:var(--c2)}
+  nav a:hover{background:var(--c2)}
+  header{padding-left:24px;padding-right:24px}
+  main{max-width:1100px;padding:20px 24px}
+  main:has(form){max-width:760px}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  #toast{left:auto;right:24px;bottom:24px;max-width:420px}
+  a.card:hover,a.kpi:hover{border-color:var(--c)}
+  .btn{cursor:pointer}
+}
